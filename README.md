@@ -83,7 +83,7 @@ Use the code snippet below in your workflow to upload run a flutter android test
 
 ```yaml
   name: Upload and Run Tests on Browserstack
-  uses: Grodien/browserstack-flutter-action@v1.3
+  uses: SchweizerischeBundesbahnen/browserstack-flutter-action@v1.3
   with:
     browserstackUsername: ${{ secrets.BROWSERSTACK_USERNAME }}
     browserstackAccessKey: ${{ secrets.BROWSERSTACK_ACCESS_KEY }}
@@ -99,7 +99,7 @@ Use the code snippet below in your workflow to upload run a flutter ios test:
 
 ```yaml
 - name: Upload and Run on Browserstack
-  uses: Grodien/browserstack-flutter-action@v1.3
+  uses: SchweizerischeBundesbahnen/browserstack-flutter-action@v1.3
   with:
     browserstackUsername: ${{ secrets.BROWSERSTACK_USERNAME }}
     browserstackAccessKey: ${{ secrets.BROWSERSTACK_ACCESS_KEY }}
@@ -109,3 +109,15 @@ Use the code snippet below in your workflow to upload run a flutter ios test:
     testPackagePath: ${{ github.workspace }}/build/ios_integration/Build/Products/app-integrationtest-release.zip
     devices: iPad 9th-15
 ```
+
+## Support
+For bugs and feature requests please [open an issue](https://github.com/SchweizerischeBundesbahnen/browserstack-flutter-action/issues/new).
+
+## License
+This project is licensed under the [MIT License](LICENSE).
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and [CODING_STANDARDS.md](CODING_STANDARDS.md) for the coding standards.
+
+## Code of Conduct
+This project follows the [Code of Conduct](CODE_OF_CONDUCT.md).
